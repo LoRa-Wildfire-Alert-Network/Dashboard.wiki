@@ -19,5 +19,5 @@ The motivation behind the CS project is to develop a functioning web application
 - Any and all individuals at risk of wildfire evacautions
 
 ### What success looks like
-- Creating a dashboard that generates warnings and alerts well before traditional methods of wildfire detection (lookouts, AI camera detection, citizen reporting)
+- Creating a dashboard that allows for real-time monitoring and generates warnings and alerts well before traditional methods of wildfire detection (lookouts, AI camera detection, citizen reporting)
 
