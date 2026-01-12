@@ -29,8 +29,15 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
     - Session management with automatic timeout
 
 ## Key user stories
-- As a **TBD**, I want **TBD**, so that **TBD**.
-- As a **TBD**, I want **TBD**, so that **TBD**.
+- As a fire department dispatcher, I want to receive notifications on my mobile device when sensor nodes detect anomalous temperature, humidity, or AQI readings, so that I can immediately assess and respond to potential wildfire threats.
+- As a private land owner, I want to receive alerts specifically for sensors near my property, so that I'm only notified about threats relevant to me.
+- As a park ranger, I want to view alert details including timestamp, location, sensor readings, and trend data, so that I can determine if this is a genuine threat or a false positive.
+- As a fire department chief, I want to access the dashboard from my mobile device with a responsive interface, so that I can monitor the system while in the field or away from my desk.
+- As a private land owner, I want to only see sensors and alerts for properties I own or manage, so that my dashboard isn't cluttered with irrelevant information.
+- As a municipality fire chief, I want to see which sensor nodes in my jurisdiction are online, offline, or experiencing connectivity issues, so that I know which areas have active monitoring coverage.
+- As a system administrator, I want to receive notifications when sensors in my organization go offline for more than 30 minutes, so that I can dispatch maintenance teams.
+- As a federal agency officer, I want to view battery levels for all sensors in my network, so that I can plan battery replacement schedules.
+- As a private land owner, I want to see the last communication timestamp for each of my sensors, so that I know my property is being actively monitored.
 
 ## Scope
 ### In-scope (this term)
