@@ -7,9 +7,11 @@ _Owner: Derek Knowlton | Last updated: 2026-01-11 | Status: Draft_
 ### **System Architecture**
 
 <img width="678" height="235" alt="System architecture overview" src="https://github.com/user-attachments/assets/bfc9a7e8-52b4-4da1-b813-db00d5ba943d" />
-Figure 1: System Architecture Overview![]
+
+Figure 1: System Architecture Overview
 
 <img width="530" height="322" alt="Simple overview of top-level component interactions" src="https://github.com/user-attachments/assets/68e793ab-d1b2-4a41-a4ac-e1f9025e2f40" />
+
 Figure 2: Simple overview of top-level component interactions
 
 This project implements a wildfire detection and monitoring system that uses LoRaWAN-connected environmental sensors, a gateway network server, and a web dashboard for real-time visualization. The system's goal is to detect fire-related conditions, such as temperature spikes and smoke concentration, and display them on a responsive user interface for rapid analysis and alerting.
