@@ -43,8 +43,10 @@ This project implements a wildfire detection and monitoring system that uses LoR
 
 **2\. Database and Storage Design**
 
-**2.1 Schema Overview**![]
+**2.1 Schema Overview**
+
 <img width="561" height="227" alt="Screenshot 2026-01-11 at 21 30 56" src="https://github.com/user-attachments/assets/5de53553-b1a4-4f41-8ad2-c2da3a0efbbf" />
+
 Figure 3: Database Schema
 
 - The database will have three main objects it stores: nodes, telemetry data, and alerts. See the above photo for reference
@@ -59,7 +61,9 @@ Figure 3: Database Schema
 ### **Functional Area Detail (components/modules)**
 
 **Web Dashboard**
+
 <img width="551" height="271" alt="Screenshot 2026-01-11 at 21 31 58" src="https://github.com/user-attachments/assets/a2db9444-eb86-4967-ac63-b31affd4736c" />
+
 Figure 4: Simple Mockup of Dashboard Design
 
 - The web dashboard serves as a real-time monitoring interface system and is the primary human-machine interface for the LoRa Wildfire Early Detection and Alert system ("The System"). The dashboard will provide real-time monitoring and analysis capabilities and display sensor data through an interactive web interface. The interface must handle streaming sensor data from multiple LoRa nodes, display geographic locations, visualize environmental metrics, and provide immediate visual/auditory alerts when fire conditions are detected.
