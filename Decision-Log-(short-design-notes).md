@@ -9,12 +9,12 @@ Use short entries so decisions are easy to audit and do not require re-hashing.
 
 ### Template
 - **Date:** YYYY-MM-DD
-- **Owner:** @name
-- **Question:** TBD
-- **Options considered:** A) TBD, B) TBD, C) TBD
-- **Decision:** TBD
-- **Why:** TBD
-- **Consequences:** TBD
+    - **Owner:** @name
+    - **Question:** TBD
+    - **Options considered:** A) TBD, B) TBD, C) TBD
+    - **Decision:** TBD
+    - **Why:** TBD
+    - **Consequences:** TBD
 
 ### Entries
 - **Date:** 2026-01-11
