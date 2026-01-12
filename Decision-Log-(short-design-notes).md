@@ -17,11 +17,19 @@ Use short entries so decisions are easy to audit and do not require re-hashing.
 - **Consequences:** TBD
 
 ### Entries
-- **Date:** 2026-01-09
-  - **Owner:** TBD
+- **Date:** 2026-01-11
+- **Owner:** Derek Knowlton
+- **Question:** How will we keep code correctly formatted per the language's style guide?
+- **Options considered:** A) Plugins and packages for the language, B) Manual code review, C) CI rules
+- **Decision:** Plugins and packages for the language
+- **Why:** Simplest balance between setup complexity and hands-on work
+- **Consequences:** Slight variations between individuals' installations are possible
+
+- **Date:** 2026-01-11
+  - **Owner:** Derek Knowlton
   - **Question:** How will we structure docs (wiki vs repo docs)?
   - **Options considered:** A) Wiki only, B) Repo `/docs` only, C) Hybrid
-  - **Decision:** TBD
-  - **Why:** TBD
-  - **Consequences:** TBD
+  - **Decision:** Wiki only
+  - **Why:** Keep everything centralized and separate from development repo to minimize congestion of commits.
+  - **Consequences:** Less accessible to developers than option B or C
 
