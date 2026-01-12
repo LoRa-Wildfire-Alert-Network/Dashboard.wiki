@@ -53,8 +53,8 @@ TBD
 ```
 
 ## Branching & Release
-- Branch model (e.g., trunk-based or GitFlow): TBD
-- Branch naming: TBD
+- Branch model: Trunk-based development
+- Branch naming: Task/feature name
 - Versioning/tagging: TBD
 - Release checklist:
   - [ ] Build
