@@ -12,16 +12,16 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 5. Run tests
 
 ## Prerequisites
-- Runtime(s): TBD
-- Package manager(s): TBD
+- Runtime(s): Node JS and Python 3.(x) (Fill in later)
+- Package manager(s): npm, npx
 - Database(s): TBD
 - Tooling (Docker/Make/etc.): TBD
 
 ## Clone and setup
 ```bash
-git clone TBD
-cd TBD
-TBD
+git clone https://github.com/LoRa-Wildfire-Alert-Network/Dashboard
+cd Dashboard/frontend
+npm install
 ```
 
 ## Environment variables
@@ -34,7 +34,8 @@ TBD
 TBD
 
 # run app
-TBD
+cd Dashboard/frontend
+npm run dev
 ```
 
 ## Repo layout (conventions)
