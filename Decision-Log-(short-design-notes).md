@@ -18,12 +18,12 @@ Use short entries so decisions are easy to audit and do not require re-hashing.
 
 ### Entries
 - **Date:** 2026-01-11
-- **Owner:** Derek Knowlton
-- **Question:** How will we keep code correctly formatted per the language's style guide?
-- **Options considered:** A) Plugins and packages for the language, B) Manual code review, C) CI rules
-- **Decision:** Plugins and packages for the language
-- **Why:** Simplest balance between setup complexity and hands-on work
-- **Consequences:** Slight variations between individuals' installations are possible
+    - **Owner:** Derek Knowlton
+    - **Question:** How will we keep code correctly formatted per the language's style guide?
+    - **Options considered:** A) Plugins and packages for the language, B) Manual code review, C) CI rules
+    - **Decision:** Plugins and packages for the language
+    - **Why:** Simplest balance between setup complexity and hands-on work
+    - **Consequences:** Slight variations between individuals' installations are possible
 
 - **Date:** 2026-01-11
   - **Owner:** Derek Knowlton
