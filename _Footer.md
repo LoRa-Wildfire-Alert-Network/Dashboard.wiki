@@ -1,5 +1,5 @@
-**Owner:** TBD  
-**Last updated:** 2026-01-09  
+**Owner:** Derek Knowlton  
+**Last updated:** 2026-01-11  
 **Status:** Draft
 
 Single sources of truth (links only)
