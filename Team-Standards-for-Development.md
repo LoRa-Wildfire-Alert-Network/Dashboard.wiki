@@ -11,15 +11,21 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
   - CI/CD – policy and pipeline overview, who builds what and when, what runs where.
 
 ## Team Communication Standards (461 policy summary)
-- Primary channel: TBD
-- Response expectations: TBD
+- Primary channel: Microsoft Teams
+- Response expectations: 24 Hours
 - Meeting cadence: TBD
 - Decision capture: [Decision Log (short design notes)](<Decision Log (short design notes)>) and/or [Architecture Decision Records (ADRs)](<Architecture Decision Records (ADRs)>)
 
 ## Coding Standards
-- Languages & style guides: TBD
-- Formatting: TBD
-- Linting: TBD
+- Languages & style guides: 
+    - Frontend: React with Typescript and TailwindCSS
+    - Backend: Python
+- Formatting:
+    - Frontend: Prettier with ESLint
+    - Backend: TBD
+- Linting:
+    - Frontend: ESLint
+    - Backend: TBD
 - Commenting & documentation: TBD
 - Static analysis: TBD
 
@@ -58,10 +64,10 @@ TBD
   - [ ] Release notes updated
 
 ## Coding Review
-- PR required: TBD
-- Required approvals: TBD
+- PR required: Yes
+- Required approvals: One
 - Review checklist: correctness, tests, security, maintainability
-- When pair-programming is used: TBD
+- When pair-programming is used: At discretion (none required)
 
 ## CI/CD
 - Pipeline triggers: TBD
