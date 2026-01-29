@@ -5,17 +5,26 @@ _Owner: Derek Knowlton | Last updated: 2026-01-11 | Status: Draft_
 > Step-by-step: how to get the code, set it up, run it, and where things live in the repo. Reduces setup time for new contributors and TAs and avoids “works on my machine.”
 
 ## Quick start (step-by-step)
-1. Clone the repo
-2. Install prerequisites
-3. Configure environment
-4. Run locally
-5. Run tests
+1. Install Prerequisites
+2. Clone the repo
+```bash
+git clone https://github.com/LoRa-Wildfire-Alert-Network/Dashboard.git
+```
+3. Navigate to Dashboard/
+```bash
+cd Dashboard
+```
+4. Run Docker
+```bash
+docker compose up
+```
+5. Open web browser and navigate to http://localhost:8001
 
 ## Prerequisites
 - Runtime(s): Node JS and Python 3.(x) (Fill in later)
 - Package manager(s): npm, npx
-- Database(s): TBD
-- Tooling (Docker/Make/etc.): TBD
+- Database(s): PostgreSQL, Postgis
+- Tooling: Docker
 
 ## Clone and setup
 ```bash
@@ -30,12 +39,7 @@ npm install
 
 ## Run locally
 ```bash
-# start deps
-TBD
 
-# run app
-cd Dashboard/frontend
-npm run dev
 ```
 
 ## Repo layout (conventions)
