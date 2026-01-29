@@ -21,25 +21,38 @@ docker compose up
 5. Open web browser and navigate to http://localhost:8001
 
 ## Prerequisites
+**All installations are handled via Docker**
 - Runtime(s): Node JS and Python 3.(x) (Fill in later)
 - Package manager(s): npm, npx
 - Database(s): PostgreSQL, Postgis
 - Tooling: Docker
 
-## Clone and setup
+## Run locally
+**Mac (Homebrew)**
 ```bash
-git clone https://github.com/LoRa-Wildfire-Alert-Network/Dashboard
-cd Dashboard/frontend
-npm install
+brew install --cask docker
+
+##########################
+# Navigate to the directory you wish to clone the repository into
+##########################
+
+git clone https://github.com/LoRa-Wildfire-Alert-Network/Dashboard.git
+cd Dashboard
+docker compose up
 ```
 
-## Environment variables
-- `TBD` = TBD
-- `TBD` = TBD
-
-## Run locally
+**Debian-based Linux**
 ```bash
+# Follow the Docker setup instructions for the `apt` package manager at
+# https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository
 
+##########################
+# Navigate to the directory you wish to clone the repository into
+##########################
+
+git clone https://github.com/LoRa-Wildfire-Alert-Network/Dashboard.git
+cd Dashboard
+docker compose up
 ```
 
 ## Repo layout (conventions)
