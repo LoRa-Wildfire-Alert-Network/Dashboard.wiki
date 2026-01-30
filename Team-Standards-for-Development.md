@@ -13,7 +13,7 @@ _Owner: Derek Knowlton | Last updated: 2026-01-11 | Status: Draft_
 ## Team Communication Standards (461 policy summary)
 - Primary channel: Microsoft Teams
 - Response expectations: 24 Hours
-- Meeting cadence: TBD
+- Meeting cadence: Weekly, Sunday Evenings
 - Decision capture: [Decision Log (short design notes)](<Decision Log (short design notes)>)
 
 ## Coding Standards
@@ -27,7 +27,6 @@ _Owner: Derek Knowlton | Last updated: 2026-01-11 | Status: Draft_
     - Frontend: ESLint
     - Backend: TBD
 - Commenting & documentation: TBD
-- Static analysis: TBD
 
 ## Testing Plan & How to Run Tests
 ### What we test
