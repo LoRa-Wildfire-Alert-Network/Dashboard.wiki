@@ -14,7 +14,7 @@ _Owner: Derek Knowlton | Last updated: 2026-01-11 | Status: Draft_
 - Primary channel: Microsoft Teams
 - Response expectations: 24 Hours
 - Meeting cadence: TBD
-- Decision capture: [Decision Log (short design notes)](<Decision Log (short design notes)>) and/or [Architecture Decision Records (ADRs)](<Architecture Decision Records (ADRs)>)
+- Decision capture: [Decision Log (short design notes)](<Decision Log (short design notes)>)
 
 ## Coding Standards
 - Languages & style guides: 
