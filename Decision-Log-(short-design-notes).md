@@ -17,6 +17,15 @@ Use short entries so decisions are easy to audit and do not require re-hashing.
     - **Consequences:** TBD
 
 ### Entries
+- **Date:** 2026-02-09
+    - **Owner:** Derek Greene
+    - **Question:** How will we keep code correctly formatted per the language's style guide?
+    - **Options considered:** A) Plugins and Packages, B) Manual code review, C) CI Rules
+    - **Decision:** A combination of A and C
+    - **Why:** Users will lint using plugins and packages, linting will be enforced by CI rules
+    - **Consequences:** Differences in what the plugins and packages expect could be different than what the CI rules expect
+    - **Pull Request:** https://github.com/LoRa-Wildfire-Alert-Network/Dashboard/pull/27
+
 - **Date:** 2026-01-11
     - **Owner:** Derek Knowlton
     - **Question:** How will we keep code correctly formatted per the language's style guide?
@@ -26,10 +35,10 @@ Use short entries so decisions are easy to audit and do not require re-hashing.
     - **Consequences:** Slight variations between individuals' installations are possible
 
 - **Date:** 2026-01-11
-  - **Owner:** Derek Knowlton
-  - **Question:** How will we structure docs (wiki vs repo docs)?
-  - **Options considered:** A) Wiki only, B) Repo `/docs` only, C) Hybrid
-  - **Decision:** Wiki only
-  - **Why:** Keep everything centralized and separate from development repo to minimize congestion of commits.
-  - **Consequences:** Less accessible to developers than option B or C
+    - **Owner:** Derek Knowlton
+    - **Question:** How will we structure docs (wiki vs repo docs)?
+    - **Options considered:** A) Wiki only, B) Repo `/docs` only, C) Hybrid
+    - **Decision:** Wiki only
+    - **Why:** Keep everything centralized and separate from development repo to minimize congestion of commits.
+    - **Consequences:** Less accessible to developers than option B or C
 
