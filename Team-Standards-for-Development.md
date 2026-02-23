@@ -19,13 +19,13 @@ _Owner: Derek Knowlton | Last updated: 2026-01-11 | Status: Draft_
 ## Coding Standards
 - Languages & style guides: 
     - Frontend: React with Typescript and TailwindCSS
-    - Backend: Python
+    - Backend: Python with FastAPI
 - Formatting:
     - Frontend: Prettier with ESLint
-    - Backend: TBD
+    - Backend: Flake8
 - Linting:
     - Frontend: ESLint
-    - Backend: TBD
+    - Backend: Flake8
 - Commenting & documentation: TBD
 
 ## Testing Plan & How to Run Tests
@@ -69,8 +69,8 @@ TBD
 - When pair-programming is used: At discretion (none required)
 
 ## CI/CD
-- Pipeline triggers: TBD
+- Pipeline triggers: Pull Request + Every push after
 - Stages: build → lint → test → package → deploy (if any)
 - Environments: dev/staging/prod (if any)
-- Ownership: TBD
+- Ownership: Derek Greene
 
