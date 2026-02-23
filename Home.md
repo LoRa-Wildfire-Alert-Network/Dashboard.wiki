@@ -45,7 +45,6 @@ The LoRa Wildfire Alert Network is a distributed sensor network designed to dete
 ## Recommended pages (choose 3 or more)
 - [Data, Security, and Ethics](<Data, Security, and Ethics>) – What data you collect, how you protect it, and any ethical risks or mitigations.
 - [API Spec](<Backend API>) – endpoints/contracts, example requests/responses.
-- [Data Model & Schemas](<Data Model & Schemas>) – ERD, migrations strategy, seed data.
 - [Technical Debt](Technical-Debt) – Known shortcuts, risks, and planned improvements in the current system.
 
 ## Demo checklist (definition of success)
