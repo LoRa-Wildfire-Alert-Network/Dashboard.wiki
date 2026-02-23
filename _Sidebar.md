@@ -16,5 +16,4 @@
 ## Recommended
 - [Data, Security, and Ethics](<Data, Security, and Ethics>)
 - [API Spec](<Backend API>)
-- [Data Model & Schemas](<Data Model & Schemas>)
 - [Technical Debt](Technical-Debt)
