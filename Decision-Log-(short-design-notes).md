@@ -17,6 +17,14 @@ Use short entries so decisions are easy to audit and do not require re-hashing.
     - **Consequences:** TBD
 
 ### Entries
+- **Date:** 2026-02-15
+    - **Owner:** Zachary Speiser, Derek Greene, Derek Knowlton
+    - **Question:** How should we deliver notifications to users?
+    - **Options considered:** A) Email-to-text service, B) Email only, C) Utilize paid texting service 
+    - **Decision:** Email only
+    - **Why:** Email-to-text services are no longer regularly used by carriers, and we want to keep costs down.
+    - **Consequences:** Notifications will only be useful if users have email notifications set on their phone.
+
 - **Date:** 2026-02-09
     - **Owner:** Derek Greene
     - **Question:** How will we keep code correctly formatted per the language's style guide?
