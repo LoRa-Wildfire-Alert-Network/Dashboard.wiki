@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-03-02 | Status: Alpha Release_
+_Owner: Derek Knowlton | Last updated: 2026-03-02 | Status: Alpha Release_
 
 # Data, Security, and Ethics
 
