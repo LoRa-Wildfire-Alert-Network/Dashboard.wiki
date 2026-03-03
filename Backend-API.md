@@ -1,3 +1,5 @@
+_Owner: Zachary Speiser | Last updated: 2026-03-02 | Status: Alpha Release_
+
 # LoRa Wildfire Backend API — Developer Guide
 
 This document explains how to use the LoRa Wildfire Backend API — the service that provides access to node telemetry data, user subscriptions, and alert management for the LoRa Wildfire Alert Network.
