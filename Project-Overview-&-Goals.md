@@ -1,4 +1,4 @@
-_Owner: Derek Knowlton | Last updated: 2026-01-11 | Status: Alpha Release
+_Owner: Derek Knowlton | Last updated: 2026-01-11 | Status: Alpha Release_
 
 # Project Overview & Goals
 
