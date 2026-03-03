@@ -1,4 +1,4 @@
-_Owner: Derek Knowlton | Last updated: 2026-01-11 | Status: Draft_
+_Owner: Derek Knowlton | Last updated: 2026-01-11 | Status: Alpha Release
 
 # Project Overview & Goals
 
