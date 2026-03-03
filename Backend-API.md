@@ -1,4 +1,4 @@
-_Owner: Zachary Speiser | Last updated: 2026-03-02 | Status: Alpha Release_
+_Owner: Zachary Speiser | Last updated: 2026-03-01 | Status: Alpha Release_
 
 # LoRa Wildfire Backend API — Developer Guide
 
