@@ -28,29 +28,6 @@ _Owner: Derek Knowlton | Last updated: 2026-01-11 | Status: Draft_
     - Backend: Flake8
 - Commenting & documentation: Code should be self-explanatory when able. Comments to explain logic decisions or help users parse unclear code.
 
-## Testing Plan & How to Run Tests
-### What we test
-- Unit tests: TBD
-- Integration tests: TBD
-- Manual checks / smoke tests: TBD
-
-### Test data
-- Seed data strategy: TBD
-- Fixtures strategy: TBD
-- Sensitive data policy: TBD
-
-### How to run tests
-```bash
-# unit
-TBD
-
-# integration
-TBD
-
-# full suite
-TBD
-```
-
 ## Branching & Release
 - Branch model: Trunk-based development
 - Branch naming: Task/feature name
