@@ -26,7 +26,7 @@ _Owner: Derek Knowlton | Last updated: 2026-01-11 | Status: Draft_
 - Linting:
     - Frontend: ESLint
     - Backend: Flake8
-- Commenting & documentation: TBD
+- Commenting & documentation: Code should be self-explanatory when able. Comments to explain logic decisions or help users parse unclear code.
 
 ## Testing Plan & How to Run Tests
 ### What we test
