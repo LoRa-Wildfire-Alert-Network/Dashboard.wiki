@@ -31,11 +31,10 @@ _Owner: Derek Knowlton | Last updated: 2026-01-11 | Status: Draft_
 ## Branching & Release
 - Branch model: Trunk-based development
 - Branch naming: Task/feature name
-- Versioning/tagging: TBD
+- Versioning/tagging: Standard vX.X.X Release.Update.Patch numbering.
 - Release checklist:
   - [ ] Build
   - [ ] Lint/format
-  - [ ] Test suite
   - [ ] Demo script updated
   - [ ] Release notes updated
 
