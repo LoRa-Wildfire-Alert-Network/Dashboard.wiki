@@ -66,9 +66,5 @@ _Owner: Derek Knowlton | Last updated: 2026-01-11 | Status: Draft_
 - Dashboard customization and user preferences
 - Bulk sensor management tools
 - Detailed audit logs and reporting
-- Performance optimiaztion at scale
+- Performance optimization at scale
 - Comprehensive user documentation and help system
-
-## Project risks (high-level)
-- Risk: TBD → Mitigation: see [Risk Register & Mitigations](<Risk Register & Mitigations>)
-
