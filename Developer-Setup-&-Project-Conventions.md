@@ -22,15 +22,16 @@ docker compose up
 
 ## Prerequisites
 **All installations are handled via Docker**
-- Runtime(s): Node JS and Python 3.(x) (Fill in later)
+- Runtime(s): Node JS and Python 3.12
 - Package manager(s): npm, npx
-- Database(s): PostgreSQL, Postgis
-- Tooling: Docker
+- Database(s): PostgreSQL, Postgis, (SQLite for development only)
+- Tooling: Docker, Docker Compose
 
 ## Run locally
 **Mac (Homebrew)**
 ```bash
-brew install --cask docker
+# Follow the Docker setup instructions for MacOS at
+# https://docs.docker.com/desktop/setup/install/mac-install/
 
 ##########################
 # Navigate to the directory you wish to clone the repository into
@@ -55,13 +56,6 @@ cd Dashboard
 docker compose up
 ```
 
-## Repo layout (conventions)
-- `/src`: TBD
-- `/docs`: TBD
-- `/scripts`: TBD
-- `/infra`: TBD
-
-## Wiki editing workflow (optional but recommended)
-- Decide whether edits happen in GitHub UI or via a local git workflow.
-- If using git locally, clone the wiki repo and push changes to the default branch to publish.
+## Wiki editing workflow
+- Wiki updates will happen in the github UI
 
