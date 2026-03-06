@@ -249,6 +249,8 @@ Authentication required.
 
 Returns 404 if not found or not owned by user.
 
+---
+
 ### Delete Alert Preference
 
 `DELETE /alert-preferences/{pref_id}`
