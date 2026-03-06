@@ -23,7 +23,6 @@ It connects directly to a SQLite database continuously updated by `data_listener
 Typical telemetry data includes:
 
 - `device_eui`
-- `node_id`
 - `latitude`
 - `longitude`
 - `altitude`
@@ -250,6 +249,16 @@ Authentication required.
 
 Returns 404 if not found or not owned by user.
 
+### Delete Alert Preference
+
+`DELETE /alert-preferences/{pref_id}`
+
+Deletes an alert preference.
+
+Authentication required.
+
+Returns 404 if the preference does not exist or is not owned by the user.
+
 ---
 
 ## 🔟 Alert History
@@ -258,7 +267,7 @@ Returns 404 if not found or not owned by user.
 
 `GET /alerts`
 
-Returns alert events.
+Returns alert events for nodes the authenticated user is subscribed to.
 
 ### Query Parameters
 
