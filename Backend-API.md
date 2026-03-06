@@ -8,7 +8,7 @@ This document explains how to use the LoRa Wildfire Backend API — the service 
 
 ## Version Information
 
-- **Version:** 0.1.0  
+- **Version:** 0.1.3  
 - **Spec:** OpenAPI 3.1  
 - **OpenAPI Endpoint:** `/openapi.json`
 
