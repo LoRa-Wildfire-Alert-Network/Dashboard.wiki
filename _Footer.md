@@ -1,4 +1,4 @@
-**Owner:** Zachary Speiser  
+**Owner:** Derek Knowlton
 **Last updated:** 2026-03-06  
 **Status:** Draft
 
@@ -9,4 +9,4 @@ Single sources of truth (links only)
 
 Other links
 - Repo: https://github.com/LoRa-Wildfire-Alert-Network/Dashboard
-- Contact: speiserz@oregonstate.edu
+- Contact: john@example.com
