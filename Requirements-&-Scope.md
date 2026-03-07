@@ -1,8 +1,6 @@
-_Owner: Derek Knowlton | Last updated: 2026-01-11 | Status: Alpha Release_
+_Owner: Derek Knowlton | Last updated: 2026-03-06 | Status: Alpha Release_
 
 # Requirements & Scope
-
-> Your key project requirements in condensed form. Include any important user stories, features or detailed specifications, metrics (e.g., responsiveness, reliability, projected number of users), project risks, plus links to important resources (Requirements Doc). Keeps the project feasible and ties testing back to intent.
 
 ## Condensed requirements
 ### Functional requirements
