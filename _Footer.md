@@ -1,6 +1,6 @@
 **Owner:** Derek Knowlton
 **Last updated:** 2026-03-06  
-**Status:** Draft
+**Status:** Alpha Release
 
 Single sources of truth (links only)
 - Requirements doc: https://docs.google.com/document/d/16_bwN-dj-ma4YLMvljro1iHdjzi5_-QTsmM_T4cNK30/edit?usp=sharing
