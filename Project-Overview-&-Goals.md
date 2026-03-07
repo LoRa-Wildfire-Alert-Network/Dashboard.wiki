@@ -2,8 +2,6 @@ _Owner: Derek Knowlton | Last updated: 2026-03-02 | Status: Alpha Release_
 
 # Project Overview & Goals
 
-> A one-page summary of the problem, who benefits, and what “success” looks like (a short demo checklist works well). This anchors the team and gives graders a clear lens for evaluation.
-
 ## One-page summary
 ### Problem
 Oregon’s wildfire season, spanning from mid-May through late September, has become increasingly destructive due to climate change, drier conditions, and decades of fuel accumulation. These factors have led to larger, more intense, and harder-to-contain fires that threaten lives, destroy timberlands and watersheds, and devastate habitats critical to Oregon communities. The urgency of this problem was underscored on August 21, 2025, when a wildfire near Sisters, Oregon, expanded to 18,000 acres in just two days with 0% containment, forcing widespread evacuations and demanding massive firefighting resources.
