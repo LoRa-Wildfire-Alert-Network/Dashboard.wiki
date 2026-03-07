@@ -1,4 +1,4 @@
-_Owner: Derek Knowlton | Last updated: 2026-01-11_
+_Owner: Derek Knowlton | Last updated: 2026-03-06_
 
 # LoRa Wildfire Alert Network - Dashboard Wiki
 Welcome to the comprehensive documentation for the LoRa Wildfire Alert Network Dashboard. This wiki provides detailed information about system architecture, deployment, troubleshooting, and best practices for managing the wildfire detection and alert system.
