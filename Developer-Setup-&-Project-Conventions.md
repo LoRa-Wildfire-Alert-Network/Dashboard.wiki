@@ -1,8 +1,6 @@
-_Owner: Derek Knowlton | Last updated: 2026-03-02 | Status: Alpha Release_
+_Owner: Derek Knowlton | Last updated: 2026-03-06 | Status: Alpha Release_
 
 # Developer Setup & Project Conventions
-
-> Step-by-step: how to get the code, set it up, run it, and where things live in the repo. Reduces setup time for new contributors and TAs and avoids “works on my machine.”
 
 ## Quick start (step-by-step)
 1. Install Prerequisites
@@ -24,7 +22,7 @@ docker compose up
 **All installations are handled via Docker**
 - Runtime(s): Node JS and Python 3.12
 - Package manager(s): npm, npx
-- Database(s): PostgreSQL, Postgis, (SQLite for development only)
+- Database(s): PostgreSQL, PostGIS, (SQLite for development only)
 - Tooling: Docker, Docker Compose
 
 ## Run locally
