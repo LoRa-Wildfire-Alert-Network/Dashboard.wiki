@@ -9,4 +9,3 @@ Single sources of truth (links only)
 
 Other links
 - Repo: https://github.com/LoRa-Wildfire-Alert-Network/Dashboard
-- Contact: john@example.com
