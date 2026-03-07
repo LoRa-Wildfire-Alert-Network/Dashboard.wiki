@@ -1,4 +1,4 @@
-_Owner: Derek Knowlton | Last updated: 2026-03-02 | Status: Alpha Release_
+_Owner: Derek Knowlton | Last updated: 2026-03-06 | Status: Alpha Release_
 
 # Data, Security, and Ethics
 
@@ -11,7 +11,7 @@ Describe what data you collect, how you protect it, and any ethical risks or mit
 - Data retention: Indefinitely (will revisit after alpha deployment)
 
 ## Security controls (high level)
-- AuthN/AuthZ: Clerk JS
+- AuthN/AuthZ: Clerk JS + JWT
 - Encryption (in transit/at rest): None (Currently, no sensitive data is stored)
 
 ## Ethical risks and mitigations
