@@ -2,8 +2,6 @@ _Owner: Derek Knowlton | Last updated: 2026-03-02 | Status: Alpha Release_
 
 # Decision Log (short design notes)
 
-> Small entries with: the question, options, the choice, and why (date + owner). Prevents re-hashing old debates and shows your reasoning to graders.
-
 ## Decision entries
 Use short entries so decisions are easy to audit and do not require re-hashing.
 
