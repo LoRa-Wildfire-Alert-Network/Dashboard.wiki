@@ -1,8 +1,6 @@
-_Owner: Derek Knowlton | Last updated: 2026-03-02 | Status: Alpha Release_
+_Owner: Derek Knowlton | Last updated: 2026-03-06 | Status: Alpha Release_
 
 # Release Plan & Notes (milestones/demos)
-
-> For each milestone: what’s new, how to try it, and known issues. Helps you plan demos, communicate change, and track progress over the term.
 
 ## Milestones
 
