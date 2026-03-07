@@ -42,10 +42,10 @@ The LoRa Wildfire Alert Network is a distributed sensor network designed to dete
 - [Handoff, Reflection, and Future Work](<Handoff, Reflection, and Future Work>)
   - Limits of the current build, “if we had two more weeks,” and tips for the next team. Shows thoughtful reflection and sets up continuity.
 
-## Recommended pages (choose 3 or more)
+## Recommended pages
 - [Data, Security, and Ethics](<Data, Security, and Ethics>) – What data you collect, how you protect it, and any ethical risks or mitigations.
 - [API Spec](<Backend API>) – endpoints/contracts, example requests/responses.
-- [Technical Debt](Technical-Debt) – Known shortcuts, risks, and planned improvements in the current system.
+- [Technical Debt](<Technical-Debt>) – Known shortcuts, risks, and planned improvements in the current system.
 
 ## Demo checklist (definition of success)
 - [ ] Visit the live dashboard and sign in or create an account
