@@ -46,8 +46,4 @@ _Owner: Derek Knowlton | Last updated: 2026-03-06 | Status: Alpha Release_
 **Known issues**
 - TBD
 
-## Demo readiness checklist (per milestone)
-- [ ] Tests passing
-- [ ] Demo script updated: [Demo Scripts](<Demo Scripts>)
-- [ ] Release notes updated: [Release Notes / Changelog](<Release Notes - Changelog>)
 
