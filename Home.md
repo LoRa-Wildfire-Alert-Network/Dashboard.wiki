@@ -48,6 +48,6 @@ The LoRa Wildfire Alert Network is a distributed sensor network designed to dete
 - [Technical Debt](Technical-Debt) – Known shortcuts, risks, and planned improvements in the current system.
 
 ## Demo checklist (definition of success)
-- [ ] TBD
-- [ ] TBD
-- [ ] TBD
+- [ ] Visit the live dashboard and sign in or create an account
+- [ ] Browse the node list or map view — expand any node card to see detailed telemetry and historical data
+- [ ] Subscribe to a node to receive threshold alerts
