@@ -31,7 +31,7 @@ The LoRa Wildfire Alert Network is a distributed sensor network designed to dete
 - [Developer Setup & Project Conventions](<Developer Setup & Project Conventions>)
   - Step-by-step: how to get the code, set it up, run it, and where things live in the repo. Reduces setup time for new contributors and TAs and avoids “works on my machine.”
 
-- [User Guide / Application Walkthrough](<User Guide / Application Walkthrough>)
+- [User Guide / Application Walkthrough](<User Guide Application Walkthrough>)
   - Provides step-by-step instructions for using the LoRa Wildfire Dashboard, including account setup, navigating the map and node list, subscribing to nodes, viewing telemetry data, and managing alerts. This guide is intended for non-technical users such as emergency responders, land managers, and monitoring personnel.
 
 - [Known Issues and Technical Debt](<Known Issues and Technical Debt>)
