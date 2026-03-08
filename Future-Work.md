@@ -24,6 +24,7 @@ _Owner: Zachary Speiser | Last updated: 2026-03-07 | Status: Alpha Release_
 ## Tips for the next team
 
 - Start with: [Home](<Home>) and [Developer Setup & Project Conventions](<Developer Setup & Project Conventions>)
+- Review: [Decision Log (short design notes)](<Decision Log (short design notes)>)
 - Review the **Backend API documentation** to understand available endpoints and data models.
 - Inspect the **data ingestion pipeline (`data_listener.py`)** to understand how telemetry flows into the database.
 - Use the **API endpoints** and dashboard UI together to trace how telemetry data becomes alerts and map updates.
