@@ -37,6 +37,64 @@ Some endpoints require authentication using a Clerk JWT.
 
 ---
 
+## Data Model Overview
+
+The LoRa Wildfire Alert Network stores sensor telemetry, user information, and alert configuration data in the backend database. The following entities represent the primary data structures used by the system.
+
+---
+
+### Users
+
+Represents individuals who can access the dashboard and manage node subscriptions.
+
+| Field | Description |
+|------|-------------|
+| id | Unique identifier for the user |
+| email | Email address associated with the user account |
+| auth_sub | Unique authentication identifier provided by the authentication service |
+
+---
+
+### Nodes
+
+Represents LoRa sensor devices deployed in the field that monitor environmental conditions.
+
+| Field | Description |
+|------|-------------|
+| dev_eui | Unique device identifier assigned to the LoRa sensor node |
+| latitude | Geographic latitude of the node location |
+| longitude | Geographic longitude of the node location |
+| altitude | Elevation of the node above sea level (meters) |
+
+---
+
+### Telemetry
+
+Stores environmental readings transmitted by sensor nodes.
+
+| Field | Description |
+|------|-------------|
+| dev_eui | Identifier of the node that generated the telemetry |
+| temperature | Recorded temperature in degrees Celsius |
+| humidity | Relative humidity percentage |
+| battery | Remaining battery level as a percentage |
+| smoke_detected | Boolean value indicating whether smoke was detected |
+| timestamp | Time when the telemetry reading was recorded |
+
+---
+
+### Alert Preferences
+
+Defines which nodes a user is subscribed to for alert notifications.
+
+| Field | Description |
+|------|-------------|
+| user_id | Identifier of the user who owns the alert preference |
+| dev_eui | Identifier of the node the user is subscribed to |
+| enabled | Indicates whether alerts are currently enabled for this node |
+
+---
+
 ## Base URL
 
 When running locally:
