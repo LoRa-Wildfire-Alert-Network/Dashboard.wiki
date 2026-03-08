@@ -64,6 +64,9 @@ The LoRa Wildfire Alert Network is a distributed sensor network designed to dete
 - [Data, Security, and Ethics](<Data, Security, and Ethics>) 
   - What data you collect, how you protect it, and any ethical risks or mitigations.
 
+- [Data Model & Schemas](<Data Model & Schemas>)
+  - Documents the backend database structure used by the LoRa Wildfire Alert Network, including core entities such as gateways, sensor nodes, telemetry readings, users, subscriptions, alerts, and alert preferences. It also describes relationships between entities, indexing strategy, and how the database schema is initialized and maintained.
+
 ## Demo checklist (definition of success)
 - [ ] Visit the live dashboard and sign in or create an account
 - [ ] Browse the node list or map view — expand any node card to see detailed telemetry and historical data
