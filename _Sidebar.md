@@ -17,3 +17,4 @@
 - [Decision Log (short design notes)](<Decision Log (short design notes)>)
 - [Release Plan & Notes (milestones/demos)](<Release Plan & Notes (milestones demos)>)
 - [Data, Security, and Ethics](<Data, Security, and Ethics>)
+- [Data Model & Schemas](<Data Model & Schemas>)
