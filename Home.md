@@ -58,7 +58,7 @@ The LoRa Wildfire Alert Network is a distributed sensor network designed to dete
 - [Decision Log (short design notes)](<Decision Log (short design notes)>)
   - A record of key design and implementation decisions made during development. Each entry briefly describes the problem considered, the options evaluated, the decision made, and the reasoning behind it. This helps future contributors understand why certain technical choices were made and prevents revisiting previously resolved discussions.
 
-- [Release Plan & Notes (milestones/demos)](<Release Plan & Notes (milestones - demos)>)
+- [Release Plan & Notes (milestones/demos)](<Release Plan & Notes (milestones demos)>)
   - For each milestone: what’s new, how to try it, and known issues. Helps you plan demos, communicate change, and track progress over the term.
 
 - [Data, Security, and Ethics](<Data, Security, and Ethics>) 
