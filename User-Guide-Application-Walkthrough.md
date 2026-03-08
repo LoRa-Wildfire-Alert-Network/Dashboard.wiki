@@ -1,3 +1,5 @@
+_Owner: Zachary Speiser | Last updated: 2026-03-07 | Status: Alpha Release_
+
 # User Guide / Application Walkthrough
 
 The **LoRa Wildfire Alert Network Dashboard User Guide** provides detailed instructions for using the dashboard to monitor wildfire sensor nodes, manage subscriptions, and interpret environmental alerts.
