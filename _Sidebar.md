@@ -9,7 +9,7 @@
 - [System Design (with diagrams)](<System Design (with diagrams)>)
 - [Developer Setup & Project Conventions](<Developer Setup & Project Conventions>)
 - [User Guide / Application Walkthrough](<User Guide Application Walkthrough>)
-- [Known Issues and Technical Debt](<Technical-Debt>)
+- [Known Issues and Technical Debt](<Known Issues and Technical Debt>)
 - [Future Work](<Handoff, Reflection, and Future Work>)
 - [API and Data Model Reference](<Backend API>)
 - [Team Standards for Development](<Team Standards for Development>)
