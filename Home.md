@@ -18,9 +18,31 @@ The LoRa Wildfire Alert Network is a distributed sensor network designed to dete
 4. Alert System: Notification engine for distributing alerts relevant parties
 5. Database Layer: Persistent storage for sensor data, alerts, and configuration
 
-## REQUIRED: Must-have wiki pages (if applicable to your project)
+## Wiki Pages
 - [Project Overview & Goals](<Project Overview & Goals>)
   - A one-page summary of the problem, who benefits, and what “success” looks like (a short demo checklist works well). This anchors the team and gives graders a clear lens for evaluation.
+
+- [Team Roles and Contributions](<Team Roles and Contributions>)
+  - Identifies each team member’s primary responsibilities and contributions to the project, including development areas, documentation, system design, and collaboration roles. This clarifies how work was divided across the team and highlights individual contributions to the LoRa Wildfire Alert Network.
+
+- [System Design (with diagrams)](<System Design (with diagrams)>)
+  - The big picture: main parts, how they talk, data flow, key assumptions, and links to important resources (Design Doc). Builds a shared mental model so teammates and reviewers can follow your design.
+
+- [Developer Setup & Project Conventions](<Developer Setup & Project Conventions>)
+  - Step-by-step: how to get the code, set it up, run it, and where things live in the repo. Reduces setup time for new contributors and TAs and avoids “works on my machine.”
+
+- [User Guide / Application Walkthrough](<User Guide / Application Walkthrough>)
+  - Provides step-by-step instructions for using the LoRa Wildfire Dashboard, including account setup, navigating the map and node list, subscribing to nodes, viewing telemetry data, and managing alerts. This guide is intended for non-technical users such as emergency responders, land managers, and monitoring personnel.
+
+- [Known Issues and Technical Debt](<Known Issues and Technical Debt>)
+  - Documents current system limitations, known bugs, and areas where temporary solutions or shortcuts were used. This page helps track technical debt and outlines improvements planned for future development.
+
+- [Future Work](<Future Work>)
+  - Describes potential improvements, planned features, and areas for further development beyond the current release. This section highlights opportunities to expand the system’s capabilities and improve reliability, performance, and usability in future versions.
+
+- [API and Data Model Reference](<API and Data Model Reference>)
+  - Documents the backend REST API endpoints and the underlying data model used by the system, including request and response formats, authentication requirements, and the structure of entities such as users, nodes, telemetry, and alert preferences.
+
 - [Team Standards for Development](<Team Standards for Development>)
   - A concise summary of the most important working rules for your team, especially as they apply to development. Should cover:
     - Team Communication Standards – Concise summary of 461 policy. Update if necessary.
@@ -29,23 +51,17 @@ The LoRa Wildfire Alert Network is a distributed sensor network designed to dete
     - Branching & Release – git flow, versioning, tagging, release checklist.
     - Coding Review – when and how is code reviewed, using pull-requests, formal review sessions, pair-programming, etc.
     - CI/CD – policy and pipeline overview, who builds what and when, what runs where.
+
 - [Requirements & Scope](<Requirements & Scope>)
   - Your key project requirements in condensed form. Include any important user stories, features or detailed specifications, metrics (e.g., responsiveness, reliability, projected number of users), project risks, plus links to important resources (Requirements Doc). Keeps the project feasible and ties testing back to intent.
-- [System Design (with diagrams)](<System Design (with diagrams)>)
-  - The big picture: main parts, how they talk, data flow, key assumptions, and links to important resources (Design Doc). Builds a shared mental model so teammates and reviewers can follow your design.
-- [Developer Setup & Project Conventions](<Developer Setup & Project Conventions>)
-  - Step-by-step: how to get the code, set it up, run it, and where things live in the repo. Reduces setup time for new contributors and TAs and avoids “works on my machine.”
+
 - [Decision Log (short design notes)](<Decision Log (short design notes)>)
   - Small entries with: the question, options, the choice, and why (date + owner). Prevents re-hashing old debates and shows your reasoning to graders.
+
 - [Release Plan & Notes (milestones/demos)](<Release Plan & Notes (milestones - demos)>)
   - For each milestone: what’s new, how to try it, and known issues. Helps you plan demos, communicate change, and track progress over the term.
-- [Handoff, Reflection, and Future Work](<Handoff, Reflection, and Future Work>)
-  - Limits of the current build, “if we had two more weeks,” and tips for the next team. Shows thoughtful reflection and sets up continuity.
 
-## Recommended pages
 - [Data, Security, and Ethics](<Data, Security, and Ethics>) – What data you collect, how you protect it, and any ethical risks or mitigations.
-- [API Spec](<Backend API>) – endpoints/contracts, example requests/responses.
-- [Technical Debt](<Technical-Debt>) – Known shortcuts, risks, and planned improvements in the current system.
 
 ## Demo checklist (definition of success)
 - [ ] Visit the live dashboard and sign in or create an account
