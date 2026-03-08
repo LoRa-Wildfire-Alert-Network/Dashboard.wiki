@@ -1,4 +1,4 @@
-# User Guide / Application Walkthrough
+# User Guide Application Walkthrough
 
 The **LoRa Wildfire Alert Network Dashboard User Guide** provides detailed instructions for using the dashboard to monitor wildfire sensor nodes, manage subscriptions, and interpret environmental alerts.
 
