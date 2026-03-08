@@ -64,6 +64,9 @@ The LoRa Wildfire Alert Network is a distributed sensor network designed to dete
 - [Data, Security, and Ethics](<Data, Security, and Ethics>) 
   - What data you collect, how you protect it, and any ethical risks or mitigations.
 
+- [Decision Log (short design notes)](<Decision Log (short design notes)>)
+  - A record of key design and implementation decisions made during development. Each entry briefly describes the problem considered, the options evaluated, the decision made, and the reasoning behind it. This helps future contributors understand why certain technical choices were made and prevents revisiting previously resolved discussions.
+
 ## Demo checklist (definition of success)
 - [ ] Visit the live dashboard and sign in or create an account
 - [ ] Browse the node list or map view — expand any node card to see detailed telemetry and historical data
