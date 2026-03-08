@@ -1,3 +1,5 @@
+_Owner: Zachary Speiser | Last updated: 2026-03-07 | Status: Alpha Release_
+
 # Team Roles and Contributions
 
 This project was developed collaboratively by a three–member team. Each member focused on specific areas of the system while also contributing to testing, documentation, and integration.
