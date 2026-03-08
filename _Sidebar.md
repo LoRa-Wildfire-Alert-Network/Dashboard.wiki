@@ -10,7 +10,7 @@
 - [Developer Setup & Project Conventions](<Developer Setup & Project Conventions>)
 - [User Guide / Application Walkthrough](<User Guide Application Walkthrough>)
 - [Known Issues and Technical Debt](<Known Issues and Technical Debt>)
-- [Future Work](<Handoff, Reflection, and Future Work>)
+- [Future Work](<Future Work>)
 - [API and Data Model Reference](<API and Data Model Reference>)
 - [Team Standards for Development](<Team Standards for Development>)
 - [Requirements & Scope](<Requirements & Scope>)
