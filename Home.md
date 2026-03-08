@@ -56,7 +56,7 @@ The LoRa Wildfire Alert Network is a distributed sensor network designed to dete
   - Your key project requirements in condensed form. Include any important user stories, features or detailed specifications, metrics (e.g., responsiveness, reliability, projected number of users), project risks, plus links to important resources (Requirements Doc). Keeps the project feasible and ties testing back to intent.
 
 - [Decision Log (short design notes)](<Decision Log (short design notes)>)
-  - Small entries with: the question, options, the choice, and why (date + owner). Prevents re-hashing old debates and shows your reasoning to graders.
+  - A record of key design and implementation decisions made during development. Each entry briefly describes the problem considered, the options evaluated, the decision made, and the reasoning behind it. This helps future contributors understand why certain technical choices were made and prevents revisiting previously resolved discussions.
 
 - [Release Plan & Notes (milestones/demos)](<Release Plan & Notes (milestones - demos)>)
   - For each milestone: what’s new, how to try it, and known issues. Helps you plan demos, communicate change, and track progress over the term.
