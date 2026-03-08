@@ -5,6 +5,7 @@
 
 ## Required
 - [Project Overview & Goals](<Project Overview & Goals>)
+- [Team Roles and Contributions](<Team Roles and Contributions>)
 - [Team Standards for Development](<Team Standards for Development>)
 - [Requirements & Scope](<Requirements & Scope>)
 - [System Design (with diagrams)](<System Design (with diagrams)>)
