@@ -53,7 +53,7 @@ The LoRa Wildfire Alert Network is a distributed sensor network designed to dete
     - CI/CD – policy and pipeline overview, who builds what and when, what runs where.
 
 - [Requirements & Scope](<Requirements & Scope>)
-  - Your key project requirements in condensed form. Include any important user stories, features or detailed specifications, metrics (e.g., responsiveness, reliability, projected number of users), project risks, plus links to important resources (Requirements Doc). Keeps the project feasible and ties testing back to intent.
+  - A concise overview of the system’s functional requirements, non-functional performance and reliability goals, key user stories, and the defined scope of the current Alpha release. This page clarifies what the LoRa Wildfire Alert Network is designed to do this term and what features are intentionally outside the current build.
 
 - [Decision Log (short design notes)](<Decision Log (short design notes)>)
   - A record of key design and implementation decisions made during development. Each entry briefly describes the problem considered, the options evaluated, the decision made, and the reasoning behind it. This helps future contributors understand why certain technical choices were made and prevents revisiting previously resolved discussions.
