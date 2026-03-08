@@ -1,6 +1,6 @@
 _Owner: Zachary Speiser | Last updated: 2026-02-09 | Status: Alpha Release_
 
-# Technical Debt
+# Known Issues and Technical Debt
 
 This section documents known technical debt in the LoRa Wildfire Alert Network. These are shortcuts or temporary decisions that work for now but should be improved as the system grows.
 
