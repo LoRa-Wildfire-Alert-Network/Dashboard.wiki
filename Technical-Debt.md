@@ -8,30 +8,25 @@ Identifying these early helps maintain long-term reliability, especially for a w
 
 ---
 
-## High Priority
+## Known Issues (Alpha)
 
-### Hardcoded Configuration Values
-Some API URLs, ports, and database paths are written directly in the code.
+These are current system limitations observed in the Alpha release.
 
-**Plan:** Move all configuration values into environment variables or a centralized config file.
+### Alert Notification Delay
+Alert emails may take several seconds to process due to background worker timing.
 
----
+### Map Rendering with Many Nodes
+If many nodes exist in the same area, the map may appear cluttered because clustering is not yet implemented.
 
-### MQTT Listener Reliability
-If the MQTT broker disconnects or ChirpStack temporarily fails, the ingestion script may stop running instead of retrying automatically.
+### Telemetry History Limit
+The dashboard currently displays the most recent 50 telemetry records per node.
 
-**Plan:** Add retry logic and stronger exception handling to prevent data loss.
+### Status Refresh Delay
+Node status updates may take several seconds after new telemetry is received.
 
 ---
 
 ## Medium Priority
-
-### Limited Input Validation
-Some FastAPI endpoints assume valid data and do not fully validate incoming requests.
-
-**Plan:** Strengthen request validation using Pydantic models and clearer error responses.
-
----
 
 ### SQLite Used for Development
 SQLite works well for development but is not ideal for scaling in production.
@@ -62,4 +57,4 @@ We will:
 - Review this page during sprint planning  
 - Prioritize high-risk reliability issues first  
 - Gradually fix lower-priority items during feature development  
-- Update this page as items are resolved  
+- Update this page as items are resolved
