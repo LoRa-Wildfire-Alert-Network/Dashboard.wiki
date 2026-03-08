@@ -3,7 +3,7 @@
 ## Start Here
 - [Home](<Home>)
 
-## Required
+## Wiki Links
 - [Project Overview & Goals](<Project Overview & Goals>)
 - [Team Roles and Contributions](<Team Roles and Contributions>)
 - [System Design (with diagrams)](<System Design (with diagrams)>)
