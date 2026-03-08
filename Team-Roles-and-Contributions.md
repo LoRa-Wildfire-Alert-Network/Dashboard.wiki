@@ -19,7 +19,7 @@ This project was developed collaboratively by a three–member team. Each member
 
 ---
 
-## Derek Greene
+## Derek Knowlton
 **Primary Responsibilities**
 - Frontend dashboard development
 - User interface and user experience design
@@ -33,7 +33,7 @@ This project was developed collaboratively by a three–member team. Each member
 
 ---
 
-## Derek Knowlton
+## Derek Greene
 **Primary Responsibilities**
 - Frontend dashboard development
 - System architecture and design coordination
