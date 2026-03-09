@@ -10,7 +10,7 @@ This project was developed collaboratively by a three–member team. Each member
 - Database schema design and management
 - Alert detection and notification logic
 - Integration of data listener ingestion
-- Implementation of and alert preference
+- Implementation of alert emails
 
 **Additional Contributions**
 - Debugging backend services
