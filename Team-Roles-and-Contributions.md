@@ -9,8 +9,8 @@ This project was developed collaboratively by a three–member team. Each member
 - Backend API development
 - Database schema design and management
 - Alert detection and notification logic
-- Integration of live sensor data ingestion
-- Implementation of subscription and alert preference systems
+- Integration of data listener ingestion
+- Implementation of and alert preference
 
 **Additional Contributions**
 - Debugging backend services
@@ -35,11 +35,13 @@ This project was developed collaboratively by a three–member team. Each member
 
 ## Derek Greene
 **Primary Responsibilities**
-- Frontend dashboard development
-- System architecture and design coordination
-- Infrastructure planning and deployment setup
+- Frontend development
+- Backend development
+- Orchestration, Infrastructure, and DevOps
+- System architecture and design
 - Project organization and documentation oversight
 - Integration of LoRa sensor network components
+- Implementation of node subscription feature
 
 **Additional Contributions**
 - Review of system design decisions
